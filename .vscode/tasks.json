@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Dev",
+      "type": "shell",
+      "command": "npm run start:dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Seed DB",
+      "type": "shell",
+      "command": "npm run seed",
+      "problemMatcher": []
+    }
+  ]
+}
